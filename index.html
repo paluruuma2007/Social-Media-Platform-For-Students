@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <h1>🎓 CampusConnect</h1>
+    <input id="search" type="search"
+           placeholder="Search posts..."
+           aria-label="Search posts">
+  </header>
+
+  <main class="layout">
+
+    <!-- Student Profile -->
+    <aside class="sidebar">
+      <div class="profile">
+        <div class="avatar" id="profileAvatar">S</div>
+        <h2 id="profileName">Student</h2>
+        <p id="profileCourse">Computer Science</p>
+      </div>
+
+      <h3>Edit Profile</h3>
+      <form id="profileForm">
+        <label>
+          Student Name
+          <input id="studentName" required maxlength="60">
+        </label>
+
+        <label>
+          Course
+          <input id="studentCourse" required maxlength="60">
+        </label>
+
+        <button type="submit">Save Profile</button>
+      </form>
+
+      <hr>
+
+      <h3>Subject Groups</h3>
+      <div id="groups" class="groups"></div>
+    </aside>
+
+    <!-- Main Feed -->
+    <section class="feed">
+      <div class="composer">
+        <h2>Create a Post</h2>
+
+        <form id="postForm">
+          <label>
+            Subject Group
+            <select id="group">
+              <option>General</option>
+              <option>Computer Science</option>
+              <option>Mathematics</option>
+              <option>Science</option>
+              <option>Business</option>
+              <option>Study Help</option>
+            </select>
+          </label>
+
+          <label>
+            Your Post
+            <textarea id="postText" rows="4"
+              placeholder="Share a question, idea or study tip..."
+              maxlength="2000" required></textarea>
+          </label>
+
+          <button type="submit">Publish Post</button>
+        </form>
+      </div>
+
+      <div class="feed-heading">
+        <h2 id="feedTitle">Student Feed</h2>
+        <button id="allPosts" class="secondary">All Posts</button>
+      </div>
+
+      <div id="postList"></div>
+      <p id="empty" hidden>No posts found in this view.</p>
+    </section>
+
+  </main>
+
+  <footer>CampusConnect · Student Community</footer>
+
+</body>
+</html>

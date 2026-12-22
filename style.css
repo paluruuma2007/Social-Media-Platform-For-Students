@@ -1,0 +1,306 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.navbar {
+  background: linear-gradient(120deg, #312e81, #6366f1);
+  color: white;
+  padding: 18px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.navbar input {
+  width: 260px;
+}
+
+.layout {
+  max-width: 1150px;
+  margin: 25px auto;
+  padding: 0 16px;
+  display: grid;
+  grid-template-columns: 260px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.sidebar,
+.composer,
+.post {
+  background: white;
+  border: 1px solid #dce3ee;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #4338ca;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.profile .avatar {
+  width: 76px;
+  height: 76px;
+  font-size: 32px;
+  margin: auto;
+  background: #4f46e5;
+  color: white;
+}
+
+.profile h2 {
+  margin: 10px 0 4px;
+  overflow-wrap: anywhere;
+}
+
+.profile p,
+.post-meta,
+footer {
+  color: #64748b;
+  font-size: 14px;
+}
+
+h2 {
+  font-size: 22px;
+  margin: 0 0 15px;
+}
+
+h3 {
+  font-size: 17px;
+}
+
+form,
+label {
+  display: grid;
+  gap: 8px;
+}
+
+form {
+  gap: 14px;
+}
+
+label {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+input,
+textarea,
+select,
+button {
+  font: inherit;
+  border-radius: 9px;
+}
+
+input,
+textarea,
+select {
+  width: 100%;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  background: #f8fafc;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+textarea:focus,
+select:focus,
+button:focus-visible {
+  outline: 2px solid #818cf8;
+  outline-offset: 2px;
+}
+
+button {
+  padding: 10px 15px;
+  border: 0;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(0.94);
+}
+
+.secondary {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #e2e8f0;
+  margin: 20px 0;
+}
+
+.groups {
+  display: grid;
+  gap: 8px;
+}
+
+.groups button {
+  text-align: left;
+  background: #f1f5f9;
+  color: #334155;
+  font-size: 14px;
+}
+
+.groups button.selected {
+  background: #e0e7ff;
+  color: #3730a3;
+}
+
+.feed-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0 15px;
+}
+
+.feed-heading h2 {
+  margin: 0;
+}
+
+.post {
+  margin-bottom: 15px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.post-header strong {
+  overflow-wrap: anywhere;
+}
+
+.post-meta {
+  margin-top: 4px;
+}
+
+.tag {
+  display: inline-block;
+  background: #ede9fe;
+  color: #5b21b6;
+  border-radius: 15px;
+  padding: 4px 10px;
+  font-size: 12px;
+  margin-top: 14px;
+}
+
+.post-text,
+.comment {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.5;
+}
+
+.post-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  border-top: 1px solid #e2e8f0;
+  padding-top: 12px;
+}
+
+.post-actions button {
+  font-size: 13px;
+  padding: 8px 12px;
+}
+
+.liked {
+  background: #fce7f3;
+  color: #9d174d;
+}
+
+.delete {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.comments {
+  margin-top: 14px;
+}
+
+.comment {
+  background: #f1f5f9;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 8px 0;
+  font-size: 14px;
+}
+
+.comment-form {
+  display: flex;
+  margin-top: 10px;
+  gap: 8px;
+}
+
+#empty {
+  text-align: center;
+  color: #64748b;
+  padding: 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 750px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navbar input {
+    width: 100%;
+  }
+
+  .groups {
+    display: flex;
+    flex-wrap: wrap;
+  }
+}
